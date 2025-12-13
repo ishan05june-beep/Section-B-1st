@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #3e2723;
+    color: white;
+    position: sticky;
+    top: 0;
+}
+div{
+    background-color: #ffcc80;
+    background-attachment: blue;
+}
+header nav a {
+    color: rgb(250, 247, 247);
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    color: #ffcc80;
+}
+
+/* Hero Section */
+.hero {
+    height: 70vh;
+    background: url('cafe.png') center/cover no-repeat;
+    text-align: center;
+    padding-top: 50px;
+}
+    
+.hero h1 {
+    background-color: rgba(91, 32, 32, 0.805);
+    font-size: 50px;
+}
+
+.hero p {
+    background-color: azure;
+    font-size: 22px;
+    margin: 20px 0;
+}
+
+.btn {
+    padding: 12px 25px;
+    background: rgba(255, 166, 0, 0.944);
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.btn:hover {
+    background: #e68900;
+}
+
+/* Menu */
+.menu {
+    h2{
+        color: black;
+        background-color: #ff9800;
+        
+    }
+    padding: 50px;
+    text-align: center;
+}
+
+.menu-items {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.item {
+    background: #fff3e0;
+    padding: 20px;
+    border-radius: 10px;
+    width: 220px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.item img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.item h3 {
+    margin: 20px 0;
+}
+
+/* About */
+.about, .contact {
+    background-color: #fff3e0;
+    padding: 50px;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background: #3e2723;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
+
+
